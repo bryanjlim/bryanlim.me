@@ -13,8 +13,7 @@ npm run dev
 
 ## Deploy
 
-Pushing to `master` auto-deploys to GitHub Pages via `.github/workflows/deploy.yml`.
-The custom domain is preserved through `public/CNAME`.
+Pushing to `master` deploys to Cloudflare Pages. The homepage links to the résumé at `public/resume.pdf`.
 
 ## Site structure
 
